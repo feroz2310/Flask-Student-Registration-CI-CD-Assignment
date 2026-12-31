@@ -44,9 +44,8 @@ This project demonstrates an end-to-end CI/CD pipeline using Docker, GitHub Acti
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ipriyank9/flask_Practice.git
+git clone https://github.com/feroz2310/Flask-Student-Registration-CI-CD-Assignment
 cd flask_Practice
-```
 
 ### 2. Create a virtual environment
 
@@ -301,7 +300,8 @@ flask_Practice/
 
 ## Assignment Evidence
 
-Screenshots and supporting evidence are available in the [CI/CD Assignment Evidence folder](https://github.com/ipriyank9/flask_Practice/tree/main/CI-CD-Assignment-Evidence).
+Screenshots and supporting evidence are available on the below path -  
+https://github.com/feroz2310/Flask-Student-Registration-CI-CD-Assignment/tree/main/Flask%20Student%20Registration%20CI_CD%20Assignment/CI-CD-Assignment-Evidence 
 
 The folder contains evidence for:
 - Successful GitHub Actions pipeline execution.
